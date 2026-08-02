@@ -1,54 +1,43 @@
-[![Open in Codespaces](https://classroom.github.com/assets/launch-codespace-2972f46106e565e64193e422d61a12cf1da4916b45550586e14ef0a7c637dd04.svg)](https://classroom.github.com/open-in-codespaces?assignment_repo_id=22172535)
-# CS F342 – Computer Architecture Labs
+# Computer Architecture & RTL Design Portfolio
+
+## 📌 Overview
+This repository contains a comprehensive series of laboratory assignments focused on digital systems design, hardware description languages, and RISC-V processor architecture. The projects demonstrate a progression from basic gate-level modeling to the structural design and execution of a multicycle bus-based RISC-V CPU. 
+
+## 🛠️ Technologies & Tools
+* **Hardware Description Language:** Verilog HDL
+* **Low-Level Programming:** RISC-V Assembly
+* **Simulation & Debugging:** Icarus Verilog, VaporView (VCD Waveforms)
+* **Web Simulators:** RISC-V Web Simulator
 
 ---
 
-## 1. Purpose of This Repository
+## 📂 Project Structure & Laboratory Modules
 
-This repository contains all laboratory work for CS F342 – Computer Architecture.
+### Lab 1: Verilog Modeling Styles and Hierarchical Design
+* Implemented a 1-bit full adder using structural, dataflow, and behavioral modeling.
+* Designed a 4-bit ripple-carry adder and extended it to support subtraction using two's complement logic.
 
-You will use one repository and one GitHub Codespace for the entire semester.
-All labs build on each other, so do not create separate repositories per lab.
+### Lab 2: Sequential Verilog Foundations
+* Developed positive-edge-triggered D flip-flops with synchronous and asynchronous resets.
+* Designed 8-bit registers, shift registers, and up-counters to understand clocked behavior and state updates.
+* Implemented a Finite State Machine (FSM) to control a sequential adder/subtractor system.
 
----
+### Lab 3: RISC-V Assembly & Instruction Architecture
+* Wrote non-trivial RISC-V assembly programs involving register-level and immediate arithmetic.
+* Manually encoded assembly instructions into 32-bit machine code and decoded machine code back into assembly.
+* Reverse-engineered and debugged machine code executing a Fibonacci sequence algorithm.
 
-## 2. Getting Started
+### Lab 4: Structural Design of a 32-bit ALU
+* Designed a structural, timing-aware 32-bit Arithmetic Logic Unit (ALU).
+* Implemented addition, subtraction, logical operations, shifting, and signed/unsigned comparison (SLT/SLTU).
+* Applied a canonical delay budget across combinational submodules to analyze critical paths and signal propagation.
 
-### Step 1: Open in GitHub Codespaces
+### Lab 5: Structural Register File & ALU Control
+* Constructed a 32-bit register file with discrete registers and a 5-to-32 write enable decoder.
+* Developed combinational logic for ALU control signals based on hierarchical RISC-V instruction fields.
+* Integrated components to trace and execute single R-Type instructions from instruction fetch to write-back.
 
-1. Open this repository on GitHub
-2. Click Code → Codespaces → Create codespace on main
-3. Wait for the Codespace to finish setting up
-
-You are expected to work inside Codespaces. This will allow you to complete the labs and assignments later, in case you do not finish them in the lab, without needing to set up the tools on your own computer.
-
----
-
-## 3. Repository Structure
-
-labs/        All lab work (lab1, lab2, ...)
-shared/      Reusable Verilog modules
-artefacts/   Generated simulation outputs
-scripts/     Compile and run scripts (not visible in codespace and not to be edited)
-.vscode/     VS Code task configuration (not visible in codespace and not to be edited)
-.devcontainer/ Codespaces environment setup (not visible in codespace and not to be edited)
-
----
-
-## 4. Lab Organization
-
-Each lab is stored in a numbered folder (lab1, lab2, ...).
-Each lab has several tasks to be completed and a `manual.md` file explaining the work.
-
----
-
-## 5. Workflow Summary
-
-1. Open in Codespaces
-2. Read lab manual
-3. Edit Verilog files
-4. Compile and run
-5. Debug
-6. Commit and push
-
----
+### Lab 7: Multicycle RISC-V CPU Design
+* Implemented the control circuit and microcoded ROM for a multicycle bus-based RISC-V CPU.
+* Designed a microsequencer to determine the next microprogram counter based on datapath inputs.
+* Wrote microcode for instruction fetch and execution of various instructions (`add`, `addi`, `lw`, `sw`, `bne`), and verified the multi-cycle CPU via testbenches.
