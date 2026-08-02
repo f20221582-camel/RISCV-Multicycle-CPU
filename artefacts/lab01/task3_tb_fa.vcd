@@ -1,0 +1,54 @@
+$date
+	Mon Jan 12 13:20:39 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb $end
+$scope module DUT $end
+$var wire 1 ! a $end
+$var wire 1 " b $end
+$var wire 1 # cin $end
+$var reg 1 $ cout $end
+$var reg 1 % sum $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0%
+0$
+0#
+0"
+0!
+$end
+#10000
+1%
+1#
+#20000
+1"
+0#
+#30000
+1$
+0%
+1#
+#40000
+0$
+1%
+1!
+0"
+0#
+#50000
+1$
+0%
+1#
+#60000
+1"
+0#
+#70000
+1%
+1#
+#80000
