@@ -1,5 +1,13 @@
 # Computer Architecture & RTL Design Portfolio
 
+> **What:** A microcoded multicycle RV32I CPU in Verilog, built up across a series of Computer Architecture labs (gates, adders, FSMs, 32-bit ALU, register file, control ROM and microsequencer).
+>
+> **Result:** Runs `add`, `addi`, `lw`, `sw` and `bne`; each lab is checked with its own testbench and VCD waveforms (in `artefacts/`).
+>
+> **Run:** `./compile.sh` (needs Icarus Verilog), then open the `.vcd` files in GTKWave or VaporView.
+>
+> **Course:** Computer Architecture, BITS Pilani, Jan to May 2026.
+
 ## 📌 Overview
 This repository contains a comprehensive series of laboratory assignments focused on digital systems design, hardware description languages, and RISC-V processor architecture. The projects demonstrate a progression from basic gate-level modeling to the structural design and execution of a multicycle bus-based RISC-V CPU. 
 
